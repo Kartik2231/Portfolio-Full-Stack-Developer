@@ -1931,33 +1931,38 @@
         }
 
         .hero {
-            grid-template-columns: minmax(0, 1fr) minmax(340px, .82fr);
-            gap: clamp(42px, 6vw, 82px);
-            min-height: 570px;
-            padding: clamp(44px, 6.4vw, 82px);
-            border-radius: 28px;
+            grid-template-columns: minmax(0, 1.08fr) minmax(340px, .92fr);
+            gap: clamp(40px, 6vw, 82px);
+            min-height: 610px;
+            padding: clamp(48px, 6.4vw, 82px);
+            border-radius: 30px;
             background:
-                radial-gradient(ellipse at 83% 30%, rgba(111, 82, 130, .25), transparent 24rem),
-                radial-gradient(ellipse at 5% 94%, rgba(164, 129, 65, .13), transparent 25rem),
+                radial-gradient(ellipse at 84% 24%, rgba(111, 82, 130, .28), transparent 24rem),
+                radial-gradient(ellipse at 8% 96%, rgba(164, 129, 65, .16), transparent 26rem),
                 linear-gradient(112deg, #0d1526 0%, #171f35 55%, #211f32 100%);
         }
 
         .hero:before {
-            position: absolute;
-            top: 8%;
-            right: 8%;
-            width: 390px;
-            height: 390px;
-            background: radial-gradient(circle, rgba(215,187,122,.08), transparent 68%);
+            top: 5%;
+            right: 5%;
+            width: 440px;
+            height: 440px;
+            background: radial-gradient(circle, rgba(215,187,122,.11), transparent 68%);
             border-radius: 50%;
-            content: "";
-            pointer-events: none;
             filter: blur(8px);
-            animation: ambient-glow 9s ease-in-out infinite;
         }
 
         .hero:after {
-            content: none;
+            position: absolute;
+            right: 4%;
+            bottom: 8%;
+            width: 175px;
+            height: 175px;
+            border: 1px solid rgba(215,187,122,.08);
+            border-radius: 50%;
+            box-shadow: 0 0 0 26px rgba(215,187,122,.025), 0 0 0 52px rgba(215,187,122,.018);
+            content: "";
+            pointer-events: none;
         }
 
         @keyframes ambient-glow {
@@ -1973,7 +1978,14 @@
         }
 
         .hero-copy {
-            max-width: 620px;
+            max-width: 660px;
+        }
+
+        .hero-kicker-row {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 14px;
         }
 
         .eyebrow {
@@ -1987,11 +1999,33 @@
             height: 1px;
         }
 
+        .hero-availability {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 10px;
+            border: 1px solid rgba(215,187,122,.18);
+            border-radius: 999px;
+            color: #c7d0df;
+            background: rgba(9,14,25,.28);
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: .04em;
+        }
+
+        .hero-availability i {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: #79d6b1;
+            box-shadow: 0 0 0 4px rgba(121,214,177,.12);
+        }
+
         h1 {
             display: grid;
             gap: 1px;
-            margin: 25px 0 17px;
-            font-size: clamp(58px, 7.3vw, 94px);
+            margin: 28px 0 20px;
+            font-size: clamp(62px, 7vw, 96px);
             line-height: .98;
             letter-spacing: -.075em;
         }
@@ -2033,9 +2067,10 @@
         }
 
         .hero-description {
-            max-width: 500px;
-            margin: 21px 0 27px;
-            font-size: 16px;
+            max-width: 535px;
+            margin: 22px 0 28px;
+            color: #c0cada;
+            font-size: 15px;
             line-height: 1.85;
         }
 
@@ -2044,14 +2079,54 @@
         }
 
         .hero-actions .button {
-            min-height: 48px;
-            padding-right: 19px;
-            padding-left: 19px;
+            min-height: 50px;
+            padding-right: 21px;
+            padding-left: 21px;
             border-radius: 12px;
             font-size: 12px;
         }
 
+        .hero-proof {
+            display: flex;
+            align-items: stretch;
+            gap: 0;
+            width: fit-content;
+            margin-top: 31px;
+            border: 1px solid rgba(164,175,197,.14);
+            border-radius: 14px;
+            background: rgba(8,13,25,.28);
+            backdrop-filter: blur(8px);
+        }
+
+        .hero-proof__item {
+            display: grid;
+            gap: 2px;
+            min-width: 112px;
+            padding: 11px 16px;
+            border-right: 1px solid rgba(164,175,197,.12);
+        }
+
+        .hero-proof__item:last-child {
+            border-right: 0;
+        }
+
+        .hero-proof__item strong {
+            color: #f0f3fb;
+            font-family: Manrope, sans-serif;
+            font-size: 13px;
+            letter-spacing: -.02em;
+        }
+
+        .hero-proof__item span {
+            color: #929db1;
+            font-size: 8px;
+            font-weight: 750;
+            letter-spacing: .11em;
+            text-transform: uppercase;
+        }
+
         .hero-note {
+            display: none;
             gap: 12px;
             margin-top: 30px;
             color: #b7c1d3;
@@ -2064,30 +2139,43 @@
 
         .showcase {
             justify-self: center;
-            width: min(100%, 430px);
-            padding: 0 12px 12px 0;
+            width: min(100%, 410px);
+            padding: 0 15px 15px 0;
         }
 
         .showcase:before {
-            inset: 14px 0 0 14px;
-            border-color: rgba(215,187,122,.48);
-            border-radius: 28px;
-            background: linear-gradient(145deg, rgba(215,187,122,.08), transparent 55%);
+            inset: 17px 0 0 17px;
+            border-color: rgba(215,187,122,.42);
+            border-radius: 30px;
+            background:
+                linear-gradient(145deg, rgba(215,187,122,.11), transparent 58%);
+        }
+
+        .showcase:after {
+            position: absolute;
+            right: -18px;
+            bottom: 42px;
+            width: 54px;
+            height: 54px;
+            border: 1px solid rgba(215,187,122,.26);
+            border-radius: 50%;
+            content: "";
+            pointer-events: none;
         }
 
         .portrait-photo {
             position: relative;
-            aspect-ratio: 4 / 4.65;
-            border-color: rgba(237,220,174,.34);
-            border-radius: 24px;
+            aspect-ratio: 4 / 5;
+            border-color: rgba(237,220,174,.38);
+            border-radius: 26px;
             object-position: center 36%;
-            box-shadow: 0 25px 58px rgba(0,0,0,.42);
+            box-shadow: 0 28px 64px rgba(0,0,0,.48);
         }
 
         .portrait-caption {
             position: absolute;
-            right: 12px;
-            bottom: 12px;
+            right: 15px;
+            bottom: 15px;
             left: 0;
             display: flex;
             align-items: flex-end;
@@ -2095,7 +2183,7 @@
             gap: 12px;
             min-height: 112px;
             padding: 42px 18px 17px;
-            border-radius: 0 0 24px 24px;
+            border-radius: 0 0 26px 26px;
             background: linear-gradient(0deg, rgba(8,12,21,.88), rgba(8,12,21,.4) 56%, transparent);
         }
 
@@ -2128,13 +2216,14 @@
         }
 
         .float-tag {
-            top: 26px;
-            right: -15px;
+            top: 28px;
+            right: -22px;
             bottom: auto;
-            padding: 9px 12px;
-            border-radius: 11px;
+            padding: 10px 13px;
+            border: 1px solid rgba(215,187,122,.26);
+            border-radius: 12px;
             font-size: 9px;
-            box-shadow: 0 12px 28px rgba(0,0,0,.3);
+            box-shadow: 0 14px 32px rgba(0,0,0,.36);
         }
 
         .float-tag span {
@@ -2156,6 +2245,11 @@
             .showcase {
                 width: min(100%, 330px);
             }
+
+            .hero-proof__item {
+                min-width: 96px;
+                padding: 10px 12px;
+            }
         }
 
         @media (max-width: 650px) {
@@ -2164,6 +2258,12 @@
                 gap: 36px;
                 padding: 35px 25px 38px;
                 border-radius: 23px;
+            }
+
+            .hero-kicker-row {
+                align-items: flex-start;
+                flex-direction: column;
+                gap: 10px;
             }
 
             h1 {
@@ -2178,6 +2278,25 @@
             .hero-description {
                 margin: 17px 0 22px;
                 font-size: 12px;
+            }
+
+            .hero-proof {
+                width: 100%;
+                margin-top: 25px;
+            }
+
+            .hero-proof__item {
+                min-width: 0;
+                flex: 1;
+                padding: 10px 9px;
+            }
+
+            .hero-proof__item strong {
+                font-size: 11px;
+            }
+
+            .hero-proof__item span {
+                font-size: 7px;
             }
 
             .hero-note {
@@ -3217,7 +3336,10 @@
     <main class="wrap" id="home">
         <section class="hero" aria-labelledby="hero-title">
             <div class="hero-copy">
-                <span class="eyebrow">Portfolio · Web development</span>
+                <div class="hero-kicker-row">
+                    <span class="eyebrow">Portfolio · Web development</span>
+                    <span class="hero-availability"><i aria-hidden="true"></i> Available for opportunities</span>
+                </div>
                 <h1 id="hero-title"><span class="hero-greeting">Hi, I'm</span><span class="hero-name">Kartik<span
                             class="hero-period">.</span></span></h1>
                 <p class="hero-role">WordPress & React Developer</p>
@@ -3227,7 +3349,10 @@
                     <a class="button" href="#projects">Explore my projects <span aria-hidden="true">→</span></a>
                     <a class="button secondary" href="#contact">Let's connect</a>
                 </div>
-                <div class="hero-note"><i aria-hidden="true"></i> Six months of hands-on WordPress internship experience
+                <div class="hero-proof" aria-label="Experience summary">
+                    <div class="hero-proof__item"><strong>6 months</strong><span>WordPress intern</span></div>
+                    <div class="hero-proof__item"><strong>React</strong><span>Frontend projects</span></div>
+                    <div class="hero-proof__item"><strong>Himachal</strong><span>Based in India</span></div>
                 </div>
             </div>
             <div class="showcase">
