@@ -1945,9 +1945,9 @@
             padding: clamp(48px, 6.4vw, 82px);
             border-radius: 30px;
             background:
-                radial-gradient(ellipse at 84% 24%, rgba(111, 82, 130, .28), transparent 24rem),
-                radial-gradient(ellipse at 8% 96%, rgba(164, 129, 65, .16), transparent 26rem),
-                linear-gradient(112deg, #0d1526 0%, #171f35 55%, #211f32 100%);
+                radial-gradient(ellipse at 82% 20%, rgba(62, 150, 166, .2), transparent 26rem),
+                radial-gradient(ellipse at 8% 96%, rgba(213, 176, 98, .14), transparent 26rem),
+                linear-gradient(112deg, #091522 0%, #111d2a 54%, #1a1d27 100%);
         }
 
         .hero:before {
@@ -1955,7 +1955,7 @@
             right: 5%;
             width: 440px;
             height: 440px;
-            background: radial-gradient(circle, rgba(215,187,122,.11), transparent 68%);
+            background: radial-gradient(circle, rgba(94,234,212,.13), transparent 68%);
             border-radius: 50%;
             filter: blur(8px);
         }
@@ -1966,9 +1966,9 @@
             bottom: 8%;
             width: 175px;
             height: 175px;
-            border: 1px solid rgba(215,187,122,.08);
+            border: 1px solid rgba(94,234,212,.11);
             border-radius: 50%;
-            box-shadow: 0 0 0 26px rgba(215,187,122,.025), 0 0 0 52px rgba(215,187,122,.018);
+            box-shadow: 0 0 0 26px rgba(94,234,212,.024), 0 0 0 52px rgba(94,234,212,.016);
             content: "";
             pointer-events: none;
         }
@@ -1997,6 +1997,7 @@
         }
 
         .eyebrow {
+            color: #70d9d1;
             gap: 11px;
             font-size: 10px;
             letter-spacing: .2em;
@@ -2005,6 +2006,7 @@
         .eyebrow:before {
             width: 27px;
             height: 1px;
+            background: #70d9d1;
         }
 
         .hero-availability {
@@ -2012,10 +2014,10 @@
             align-items: center;
             gap: 8px;
             padding: 6px 10px;
-            border: 1px solid rgba(215,187,122,.18);
+            border: 1px solid rgba(94,234,212,.18);
             border-radius: 999px;
             color: #c7d0df;
-            background: rgba(9,14,25,.28);
+            background: rgba(9,20,27,.38);
             font-size: 9px;
             font-weight: 700;
             letter-spacing: .04em;
@@ -2025,8 +2027,8 @@
             width: 6px;
             height: 6px;
             border-radius: 50%;
-            background: #79d6b1;
-            box-shadow: 0 0 0 4px rgba(121,214,177,.12);
+            background: #5eead4;
+            box-shadow: 0 0 0 4px rgba(94,234,212,.13);
         }
 
         h1 {
@@ -2050,7 +2052,7 @@
         }
 
         h1 .hero-period {
-            color: #e2c982;
+            color: #70d9d1;
         }
 
         .hero-role {
@@ -2058,9 +2060,9 @@
             align-items: center;
             gap: 9px;
             padding: 8px 12px;
-            border: 1px solid rgba(215,187,122,.24);
+            border: 1px solid rgba(94,234,212,.22);
             border-radius: 999px;
-            background: rgba(255,255,255,.035);
+            background: rgba(94,234,212,.045);
             font-size: 13px;
             letter-spacing: .005em;
         }
@@ -2069,15 +2071,15 @@
             width: 7px;
             height: 7px;
             border-radius: 50%;
-            background: #d7bb7a;
-            box-shadow: 0 0 0 4px rgba(215,187,122,.12);
+            background: #5eead4;
+            box-shadow: 0 0 0 4px rgba(94,234,212,.13);
             content: "";
         }
 
         .hero-description {
             max-width: 535px;
             margin: 22px 0 28px;
-            color: #c0cada;
+            color: #c6d2dc;
             font-size: 15px;
             line-height: 1.85;
         }
@@ -2102,15 +2104,37 @@
             font-size: 12px;
         }
 
+        .hero-actions .button:not(.secondary) {
+            border-color: rgba(94,234,212,.45);
+            background: linear-gradient(135deg, #75e0d5, #43bdb5);
+            color: #07151a;
+            box-shadow: 0 10px 26px rgba(12, 113, 111, .24), inset 0 1px 0 rgba(255,255,255,.35);
+        }
+
+        .hero-actions .button:not(.secondary):hover {
+            background: linear-gradient(135deg, #91ebe1, #51cbc2);
+        }
+
+        .hero-actions .button.secondary {
+            border-color: rgba(94,234,212,.24);
+            color: #bceae5;
+            background: rgba(94,234,212,.055);
+        }
+
+        .hero-actions .button.secondary:hover {
+            border-color: rgba(94,234,212,.42);
+            background: rgba(94,234,212,.1);
+        }
+
         .hero-proof {
             display: flex;
             align-items: stretch;
             gap: 0;
             width: fit-content;
             margin-top: 31px;
-            border: 1px solid rgba(164,175,197,.14);
+            border: 1px solid rgba(94,234,212,.14);
             border-radius: 14px;
-            background: rgba(8,13,25,.28);
+            background: rgba(7,18,25,.42);
             backdrop-filter: blur(8px);
         }
 
@@ -2127,14 +2151,14 @@
         }
 
         .hero-proof__item strong {
-            color: #f0f3fb;
+            color: #effbf9;
             font-family: Manrope, sans-serif;
             font-size: 13px;
             letter-spacing: -.02em;
         }
 
         .hero-proof__item span {
-            color: #929db1;
+            color: #91a5ad;
             font-size: 8px;
             font-weight: 750;
             letter-spacing: .11em;
@@ -2155,10 +2179,10 @@
             width: 42px;
             height: 42px;
             place-items: center;
-            border: 1px solid rgba(215,187,122,.3);
+            border: 1px solid rgba(94,234,212,.32);
             border-radius: 12px;
-            color: #e5ce94;
-            background: rgba(215,187,122,.07);
+            color: #70d9d1;
+            background: rgba(94,234,212,.07);
             font-family: Manrope, sans-serif;
             font-size: 11px;
             font-weight: 850;
@@ -2203,10 +2227,10 @@
 
         .showcase:before {
             inset: 17px 0 0 17px;
-            border-color: rgba(215,187,122,.42);
+            border-color: rgba(94,234,212,.34);
             border-radius: 30px;
             background:
-                linear-gradient(145deg, rgba(215,187,122,.11), transparent 58%);
+                linear-gradient(145deg, rgba(94,234,212,.1), transparent 58%);
         }
 
         .showcase:after {
@@ -2215,7 +2239,7 @@
             bottom: 42px;
             width: 54px;
             height: 54px;
-            border: 1px solid rgba(215,187,122,.26);
+            border: 1px solid rgba(94,234,212,.22);
             border-radius: 50%;
             content: "";
             pointer-events: none;
@@ -2224,7 +2248,7 @@
         .portrait-photo {
             position: relative;
             aspect-ratio: 4 / 5;
-            border-color: rgba(237,220,174,.38);
+            border-color: rgba(112,217,209,.34);
             border-radius: 26px;
             object-position: center 36%;
             box-shadow: 0 28px 64px rgba(0,0,0,.48);
@@ -2278,7 +2302,7 @@
             right: -22px;
             bottom: auto;
             padding: 10px 13px;
-            border: 1px solid rgba(215,187,122,.26);
+            border: 1px solid rgba(94,234,212,.26);
             border-radius: 12px;
             font-size: 9px;
             box-shadow: 0 14px 32px rgba(0,0,0,.36);
