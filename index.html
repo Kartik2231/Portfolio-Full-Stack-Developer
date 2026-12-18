@@ -1819,6 +1819,14 @@
             animation-delay: .48s;
         }
 
+        html.js.page-ready .hero-copy > :nth-child(6) {
+            animation-delay: .58s;
+        }
+
+        html.js.page-ready .hero-copy > :nth-child(7) {
+            animation-delay: .68s;
+        }
+
         html.js.page-ready .showcase {
             animation: rise-in .9s .18s cubic-bezier(.4, 0, .2, 1) both;
         }
@@ -2074,6 +2082,14 @@
             line-height: 1.85;
         }
 
+        @media (min-width: 901px) {
+            .hero-description {
+                max-width: 570px;
+                font-size: 18px;
+                line-height: 1.75;
+            }
+        }
+
         .hero-actions {
             gap: 12px;
         }
@@ -2123,6 +2139,48 @@
             font-weight: 750;
             letter-spacing: .11em;
             text-transform: uppercase;
+        }
+
+        .hero-signature {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            width: fit-content;
+            margin-top: 18px;
+            color: #d5dbe7;
+        }
+
+        .hero-signature__mark {
+            display: grid;
+            width: 42px;
+            height: 42px;
+            place-items: center;
+            border: 1px solid rgba(215,187,122,.3);
+            border-radius: 12px;
+            color: #e5ce94;
+            background: rgba(215,187,122,.07);
+            font-family: Manrope, sans-serif;
+            font-size: 11px;
+            font-weight: 850;
+            letter-spacing: -.03em;
+        }
+
+        .hero-signature__text {
+            display: grid;
+            gap: 1px;
+        }
+
+        .hero-signature__text strong {
+            color: #edf1f8;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+        }
+
+        .hero-signature__text span {
+            color: #939db1;
+            font-size: 10px;
         }
 
         .hero-note {
@@ -2297,6 +2355,10 @@
 
             .hero-proof__item span {
                 font-size: 7px;
+            }
+
+            .hero-signature {
+                margin-top: 15px;
             }
 
             .hero-note {
@@ -3353,6 +3415,11 @@
                     <div class="hero-proof__item"><strong>6 months</strong><span>WordPress intern</span></div>
                     <div class="hero-proof__item"><strong>React</strong><span>Frontend projects</span></div>
                     <div class="hero-proof__item"><strong>Himachal</strong><span>Based in India</span></div>
+                </div>
+                <div class="hero-signature" aria-label="Kartik portfolio signature">
+                    <span class="hero-signature__mark">K/01</span>
+                    <span class="hero-signature__text"><strong>Thoughtful design. Practical code.</strong>
+                        <span>Built by Kartik, one useful idea at a time.</span></span>
                 </div>
             </div>
             <div class="showcase">
